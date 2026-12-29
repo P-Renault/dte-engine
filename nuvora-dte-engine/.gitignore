@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.supabase/
+.DS_Store
+node_modules/
+coverage/
+dist/
+*.log
+*.pfx
+*.p12
+*.pem
+*.key
