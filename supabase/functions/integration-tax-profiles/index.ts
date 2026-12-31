@@ -2,8 +2,8 @@ import {
   authenticateProductIntegration,
   IntegrationAuthError,
   listAuthorizedTaxProfiles,
-} from "../../../src/shared/http/auth/integration-auth.ts";
-import { jsonResponse } from "../../../src/shared/http/json-response.ts";
+} from "../_shared/integration-auth.ts";
+import { jsonResponse } from "../_shared/json-response.ts";
 
 Deno.serve(async (request: Request) => {
   if (request.method !== "GET") {
