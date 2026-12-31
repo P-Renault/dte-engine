@@ -1,0 +1,8 @@
+# Product integrations authenticate with x-dte-api-key in the function.
+# Supabase JWT verification is disabled only for these server-to-server routes;
+# the function performs its own integration-key authentication.
+[functions.integration-tax-profiles]
+verify_jwt = false
+
+[functions.health]
+verify_jwt = false
